@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TUTTI-SEG IA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { background-color: #050505; color: #e0e0e0; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+        .neon-blue { filter: drop-shadow(0 0 5px #00f2ff) drop-shadow(0 0 10px #00f2ff); }
+        .neon-green { filter: drop-shadow(0 0 5px #00ff88) drop-shadow(0 0 10px #00ff88); border-color: #00ff88; }
+        .neon-red { filter: drop-shadow(0 0 5px #ff0055) drop-shadow(0 0 10px #ff0055); border-color: #ff0055; }
+        .military-panel { background: linear-gradient(145deg, #1a1a1a, #0a0a0a); border: 1px solid #333; }
+        @keyframes pulse-red { 0% { opacity: 1; } 50% { opacity: 0.5; } 100% { opacity: 1; } }
+        .alarm-active { animation: pulse-red 0.5s infinite; background-color: rgba(255, 0, 0, 0.2); }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.35.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

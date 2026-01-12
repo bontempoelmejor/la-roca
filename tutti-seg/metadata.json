@@ -1,0 +1,7 @@
+{
+  "name": "ultimo",
+  "description": "Military-grade biometric vehicle security system with continuous facial recognition and ESP8266 integration.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
